@@ -634,19 +634,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - Repository: [Parallax3d](https://github.com/Shruti2005dwivedi/Parallax3d)
 
 ---
-
-## 🌟 Star History
-
 If you find this project useful, please consider giving it a ⭐️!
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Shruti2005dwivedi/Parallax3d&type=Date)](https://star-history.com/#Shruti2005dwivedi/Parallax3d&Date)
-
----
-
-<div align="center">
-
-**Made with ❤️ for BTech AI & Data Science**
-
-*Transform 2D → 3D with the power of AI*
-
 </div>
