@@ -12,6 +12,9 @@
 
 [Features](#-features) • [Demo](#-demo) • [Installation](#-installation) • [Usage](#-usage) • [Architecture](#-architecture) • [Tech Stack](#-tech-stack)
 
+<!-- Uncomment when you deploy to Streamlit Cloud or other platform -->
+<!-- [![Live Demo](https://img.shields.io/badge/🚀-Live%20Demo-FF4B4B.svg)](YOUR_DEMO_URL_HERE) -->
+
 </div>
 
 ---
@@ -65,15 +68,41 @@
 
 ## 🎥 Demo
 
-### Input → Output Examples
+### How It Works
 
-| Original Image | Parallax Animation | Motion Type |
-|---------------|-------------------|-------------|
-| ![Sample 1](docs/images/sample1_input.jpg) | ![Animation 1](docs/images/sample1_output.gif) | Horizontal |
-| ![Sample 2](docs/images/sample2_input.jpg) | ![Animation 2](docs/images/sample2_output.gif) | Vertical |
-| ![Sample 3](docs/images/sample3_input.jpg) | ![Animation 3](docs/images/sample3_output.gif) | Zoom |
+**Parallax3D** transforms a single 2D image through a sophisticated 10-stage pipeline:
 
-> **Note**: Sample images coming soon! Add your own to `assets/` and see the magic.
+```
+Single Image → Depth Estimation → Layer Segmentation → Motion Simulation → 3D Animation
+```
+
+### Try It Yourself!
+
+1. **Quick Demo** (No setup required):
+   ```bash
+   python demo_no_midas.py
+   ```
+   Generates a synthetic parallax animation instantly!
+
+2. **Interactive Dashboard**:
+   ```bash
+   streamlit run enhanced_dashboard.py
+   ```
+   Upload your own images and experiment with settings in real-time.
+
+3. **Your Own Images**:
+   - Place any image in `assets/`
+   - Run: `python main.py --image assets/your_image.jpg --show`
+   - Find your animation in `output/parallax_animation.gif`
+
+### Example Results
+
+**Motion Types Supported:**
+- 🔄 **Horizontal Parallax** - Classic left-right camera movement
+- ⬆️ **Vertical Parallax** - Up-down camera movement  
+- 🔍 **Zoom Parallax** - Cinematic zoom-in/out effect
+
+> **Want to see examples?** Run the demo and check the `output/` folder!
 
 ---
 
